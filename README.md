@@ -1,2 +1,3 @@
 # Data Structures and Algorithms
-my journey of learning DSA
+This is my journey of learning DSA little by little 
+

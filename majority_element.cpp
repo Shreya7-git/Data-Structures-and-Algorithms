@@ -36,7 +36,7 @@ int majorityElement(vector<int> nums,int n){
     //     return ans;
     // }
 
-// Moore's Voting Algorithm=o(n)
+// Moore's Voting Algorithm=O(n)
     int freq=0,ans=0;
     for(int i=0;i<n;i++){
         if(freq==0){
